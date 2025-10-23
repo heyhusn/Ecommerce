@@ -3,6 +3,10 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:id="@+id/imageSlider"
+    android:minHeight="150dp"
+    android:scaleType="fitCenter"
+    android:adjustViewBounds="false"
+
     >
 
 </ImageView>
